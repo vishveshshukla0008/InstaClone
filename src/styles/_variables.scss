@@ -1,0 +1,51 @@
+:root {
+  /* ========== Colors ========== */
+  --color-primary: #0095f6;
+  --color-secondary: #262626;
+
+  --color-bg: #fafafa;
+  --color-surface: #ffffff;
+
+  --color-text-main: #262626;
+  --color-text-muted: #8e8e8e;
+
+  --color-border: #dbdbdb;
+  --color-error: #e91426;
+  --color-success: #2ecc71;
+
+  --dark: #000;
+  --white: #ffffffef;
+
+  /* ========== Font Sizes ========== */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 20px;
+  --fs-2xl: 24px;
+
+  /* ========== Spacing ========== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* ========== Radius ========== */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+
+
+  --right-sm-n:-0.75rem;
+  --top-sm-n:-0.5rem;
+
+  /* ========== Shadow ========== */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  /* ========== Transition ========== */
+  --transition: 0.25s ease-in;
+}
