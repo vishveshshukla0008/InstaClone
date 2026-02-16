@@ -1,13 +1,13 @@
 :root {
   /* ========== Colors ========== */
-  --color-primary: #0095f6;
+  --color-primary: #5368ac;
   --color-secondary: #262626;
 
   --color-bg: #fafafa;
   --color-surface: #ffffff;
 
   --color-text-main: #262626;
-  --color-text-muted: #8e8e8e;
+  --color-text-muted: #9b9b9b;
 
   --color-border: #dbdbdb;
   --color-error: #e91426;
@@ -17,12 +17,19 @@
   --white: #ffffffef;
 
   /* ========== Font Sizes ========== */
+  --fs-xxs: 10px;
   --fs-xs: 12px;
   --fs-sm: 14px;
   --fs-md: 16px;
   --fs-lg: 18px;
   --fs-xl: 20px;
   --fs-2xl: 24px;
+  --fs-3xl: 26px;
+  --fs-4xl: 28px;
+  --fs-5xl: 32px;
+  --fs-6xl: 34px;
+  --fs-7xl: 36px;
+  --fs-8xl: 38px;
 
   /* ========== Spacing ========== */
   --space-1: 4px;
@@ -38,9 +45,8 @@
   --radius-lg: 12px;
   --radius-full: 999px;
 
-
-  --right-sm-n:-0.75rem;
-  --top-sm-n:-0.5rem;
+  --right-sm-n: -0.75rem;
+  --top-sm-n: -0.5rem;
 
   /* ========== Shadow ========== */
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);

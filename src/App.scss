@@ -17,8 +17,9 @@ body,
     width: 100%;
     height: 100%;
     display: grid;
-    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-columns: 1fr 3fr 1.5fr 1fr;
     padding: var(--space-3) var(--space-6);
     font-family: var(--font-primary);
+    font-weight: 300;
   }
 }
